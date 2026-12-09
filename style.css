@@ -560,6 +560,13 @@ h1 strong {
   text-transform: uppercase;
 }
 
+.section-heading h2.quote-heading {
+  max-width: 500px;
+  font: 500 clamp(21px, 2.2vw, 30px)/1.55 "Kanit", sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
 .story-card {
   max-width: 520px;
   border-left: 1px solid rgba(154,242,125,.22);
@@ -711,6 +718,7 @@ footer a span { display: inline-grid; place-items: center; width: .75em; height:
   .story { display: block; min-height: 600px; }
   .section-number { margin-bottom: 42px; }
   .section-heading h2 { font-size: 50px; }
+  .section-heading h2.quote-heading { font-size: 22px; }
   .story-card { margin-top: 55px; max-width: none; padding-left: 24px; }
   .story-card blockquote { font-size: 21px; }
 
