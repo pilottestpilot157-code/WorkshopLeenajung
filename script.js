@@ -116,7 +116,7 @@ const particles = Array.from({ length: 24 }, () => ({
   size: Math.random() * 1.8 + 0.4,
   speed: Math.random() * 0.00035 + 0.00012,
   drift: (Math.random() - 0.5) * 0.00018,
-  blue: Math.random() > 0.72
+  green: Math.random() > 0.72
 }));
 
 function drawParticles() {
@@ -138,8 +138,8 @@ function drawParticles() {
 
     ctx.beginPath();
     ctx.arc(particle.x * rect.width, particle.y * rect.height, particle.size, 0, Math.PI * 2);
-    ctx.fillStyle = particle.blue ? "rgba(76,161,201,.8)" : "rgba(241,238,230,.55)";
-    ctx.shadowColor = particle.blue ? "#4ca1c9" : "#f1eee6";
+    ctx.fillStyle = particle.green ? "rgba(154,242,125,.8)" : "rgba(241,238,230,.55)";
+    ctx.shadowColor = particle.green ? "#39c85a" : "#f1eee6";
     ctx.shadowBlur = 7;
     ctx.fill();
   });
